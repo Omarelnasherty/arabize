@@ -22,10 +22,12 @@ void main() {
     name: 'arabic_row',
   );
 
-  testWidgets('loadArabicFont can be called twice', (tester) async {
+  // A plain test, not testWidgets: registering a font makes the engine send a
+  // system fonts message later, which would schedule a frame after the tree
+  // is gone.
+  test('loadArabicFont can be called twice', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
     await loadArabicFont();
     await loadArabicFont();
-    // Loading a font notifies the engine, which schedules a frame.
-    await tester.pump();
   });
 }
