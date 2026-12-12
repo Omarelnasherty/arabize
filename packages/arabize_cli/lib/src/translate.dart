@@ -117,7 +117,7 @@ class OpenAiProvider implements TranslationProvider {
   final String model;
   final HttpPost _post;
 
-  OpenAiProvider(this.apiKey, {this.model = 'gpt-4.1-mini', HttpPost? post})
+  OpenAiProvider(this.apiKey, {this.model = 'gpt-6-luna', HttpPost? post})
     : _post = post ?? _defaultPost;
 
   @override
@@ -153,7 +153,7 @@ class GeminiProvider implements TranslationProvider {
   final String model;
   final HttpPost _post;
 
-  GeminiProvider(this.apiKey, {this.model = 'gemini-2.0-flash', HttpPost? post})
+  GeminiProvider(this.apiKey, {this.model = 'gemini-3.6-flash', HttpPost? post})
     : _post = post ?? _defaultPost;
 
   @override

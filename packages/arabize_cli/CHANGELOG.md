@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.1
+
+- Update the default translation models: `gemini-3.6-flash` replaces `gemini-2.0-flash`, which Google has shut down, and `gpt-6-luna` replaces `gpt-4.1-mini`, which OpenAI shuts down in January 2027.
+
 ## 1.0.0
 
 - First stable release. No API changes since the previous version.

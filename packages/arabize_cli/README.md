@@ -27,7 +27,7 @@ Paths and class names come from `l10n.yaml`.
 
 ```
 arabize translate --to ar
-arabize translate --to ar --provider openai --model gpt-4.1-mini
+arabize translate --to ar --provider openai --model gpt-6-luna
 ```
 
 The API key is read from `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` or `GEMINI_API_KEY`. Only new or changed messages are sent, and placeholders, plurals and select are checked in every answer.

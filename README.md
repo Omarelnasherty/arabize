@@ -96,7 +96,7 @@ dart run arabize_cli:arabize extract --replace
 ```
 dart run arabize_cli:arabize l10n-check
 dart run arabize_cli:arabize translate --to ar
-dart run arabize_cli:arabize translate --to ar --provider openai --model gpt-4.1-mini
+dart run arabize_cli:arabize translate --to ar --provider openai --model gpt-6-luna
 ```
 
 Put an `arabize.yaml` next to `pubspec.yaml` to set the tone, a glossary and words that must stay untranslated:
