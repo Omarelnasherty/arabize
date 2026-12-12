@@ -25,5 +25,7 @@ void main() {
   testWidgets('loadArabicFont can be called twice', (tester) async {
     await loadArabicFont();
     await loadArabicFont();
+    // Loading a font notifies the engine, which schedules a frame.
+    await tester.pump();
   });
 }
